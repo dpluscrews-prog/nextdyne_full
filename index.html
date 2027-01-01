@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXTDYNE — 생각이 곧 연결이 되는 세계</title>
+<meta name="claude:search" content="가상의 초거대 기업 넥스트다인의 공식 기업 사이트처럼 꾸민 디스토피아 사이버펑크 세계관 소개 페이지. 뉴럴 포트, 넥스트다인 프라임, 뉴스룸, 자산관리센터 채용 같은 평범한 기업 섹션 곳곳에 숨은 이스터 에그를 찾으면 싱크아웃, 림보, 글리치의 실체가 드러나는 사이버 호러 ARG. 깨끗한 흰 바탕의 기업 사이트가 비밀을 찾을수록 검고 붉게 무너진다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&family=Nanum+Gothic+Coding:wght@400;700&display=swap">
+<style>
+:root{--bg:#f1f1ee;--paper:#fff;--ink:#0c0e0f;--mute:#5b6064;--line:#d6d7d2;--acc:#0b8f87;--deep:#0c0e0f;--red:#e3122f;--sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;--lat:"Space Grotesk",var(--sans);--mono:"JetBrains Mono","Nanum Gothic Coding",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;color-scheme:light;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+::selection{background:var(--ink);color:#fff}
+
+/* ticker */
+.ticker{background:var(--deep);color:#c9cdcf;font:12.5px/1 var(--lat);letter-spacing:.02em;overflow:hidden;white-space:nowrap;height:30px;display:flex;align-items:center}
+.ticker .run{display:inline-flex;gap:44px;animation:tick 60s linear infinite;padding-left:100%}
+.ticker b{color:#fff;font-weight:500}.ticker .up{color:#4fd1c5}
+.ticker .bad{color:var(--red)}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(241,241,238,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.07)}
+.hd{display:flex;align-items:center;gap:28px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px/1 var(--lat);letter-spacing:.14em;text-decoration:none;user-select:none;background:none;border:0;padding:0;color:var(--ink)}
+.mark{width:22px;height:22px;border-radius:50%;border:2px solid currentColor;position:relative;flex:none}
+.mark::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--acc)}
+nav.main{display:flex;gap:24px;font-size:14.5px;flex:1}
+nav.main a{text-decoration:none;color:#2b2f32}
+nav.main a:hover{color:var(--acc)}
+.hd .tools{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.line-l{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center}
+.icon-btn i{width:14px;height:14px;border:2px solid var(--ink);border-radius:50%;position:relative;display:block;margin:-2px 0 0 -2px}
+.icon-btn i::after{content:"";position:absolute;width:6px;height:2px;background:var(--ink);right:-6px;bottom:-3px;transform:rotate(45deg)}
+@media(max-width:960px){nav.main{display:none}.hd .tools .btn{display:none}.hd{justify-content:space-between}}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#111}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.05) 35%,rgba(0,0,0,.78) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,8vh,88px);width:100%}
+.hero small{font-size:15px;opacity:.85;display:block;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,6vw,78px);line-height:1.04;letter-spacing:-.035em;margin:0 0 22px;font-weight:700;max-width:13em}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:34em;margin:0 0 30px;opacity:.9}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .caption{position:absolute;right:clamp(16px,4vw,40px);bottom:24px;z-index:2;font:12px var(--lat);opacity:.6;text-align:right}
+
+/* stats */
+.stats{background:var(--paper);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:38px 24px 34px 0;border-right:1px solid var(--line)}
+.stat+.stat{padding-left:28px}.stat:last-child{border-right:0}
+.stat b{display:block;font:500 clamp(24px,3.2vw,44px)/1 var(--lat);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat span{color:var(--mute);font-size:14.5px;display:block;margin-top:10px}
+.stat.click{cursor:pointer}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:26px 12px 24px 0}.stat+.stat{padding-left:16px}.stat:nth-child(2){border-right:0}.stat:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.stat:nth-child(4){border-top:1px solid var(--line)}}
+
+/* generic section */
+section{padding:clamp(72px,10vw,128px) 0}
+.kicker{font-size:15px;color:var(--acc);font-weight:600;margin:0 0 14px}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.08;letter-spacing:-.03em;margin:0 0 22px;font-weight:700}
+h3{font-size:21px;letter-spacing:-.01em;margin:0 0 8px}
+.lead{font-size:clamp(17px,1.5vw,19px);color:#34393c;max-width:36em}
+
+/* product */
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.split .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#ddd;position:relative}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+.ph .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.split .ph{aspect-ratio:4/3}}
+.feats{display:grid;gap:0;margin:34px 0 28px;border-top:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{font:500 15px var(--lat);color:var(--mute)}
+.feat p{margin:0}
+.fine{font-size:13px;color:#8a8e90;line-height:1.7}
+.fine .ghost{color:var(--bg);}
+.fine .ghost::selection{background:var(--red);color:#fff}
+.fine sup,.fn{cursor:help}
+
+/* safety */
+.safety{background:var(--deep);color:#e9ebec}
+.safety .lead{color:#b7bcbf}
+.safety .kicker{color:#4fd1c5}
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:48px;align-items:stretch}
+@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1/1;background:#000}
+.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage canvas{pointer-events:none}
+.stage .hud{position:absolute;left:16px;top:16px;right:16px;display:flex;justify-content:space-between;font:12px var(--mono);color:#cfe;z-index:3;text-shadow:0 1px 4px #000}
+.steps{display:flex;flex-direction:column;gap:0;border-top:1px solid #2a2e31}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid #2a2e31;color:#8d9396;transition:color .3s}
+.step .t{font:500 14px var(--lat)}
+.step .s{font:12px var(--mono);color:#5c6266}
+.step.on{color:#fff}.step.on .s{color:#4fd1c5}
+.step.bad{color:var(--red)}.step.bad .s{color:var(--red)}
+.log{font:12.5px/1.7 var(--mono);color:#7f8588;min-height:5.2em;margin:18px 0 24px;white-space:pre-wrap}
+.log .r{color:var(--red)}
+
+/* prime */
+.prime{position:relative;color:#fff;padding:0;background:#0a1a22}
+.prime .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.prime::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,12,16,.9) 0%,rgba(4,12,16,.55) 50%,rgba(4,12,16,.1) 100%);z-index:1}
+.prime .wrap{position:relative;z-index:2;padding-top:clamp(80px,11vw,140px);padding-bottom:clamp(80px,11vw,140px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
+@media(max-width:860px){.prime .wrap{grid-template-columns:minmax(0,1fr)}}
+.prime .kicker{color:#7ee0d6}
+.prime .lead{color:#d2dadd}
+.coord{font:13px var(--mono);opacity:.75;margin-top:26px}
+.floors{background:rgba(8,18,22,.66);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px 24px;align-self:end}
+.floors h3{font-size:16px;margin-bottom:12px}
+.fl{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.1);font-size:14.5px;color:#d9e2e5;width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;min-height:44px;align-items:center}
+.fl b{font:500 13px var(--lat);color:#7ee0d6}
+.fl.x{color:#56666c;cursor:pointer}
+.fl.x b{color:#56666c}
+.fl.x.open{color:var(--red)}.fl.x.open b{color:var(--red)}
+
+/* arcadia band */
+.arc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper)}
+.arc .ph{min-height:460px;position:relative;overflow:hidden}
+.arc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.arc .tx{padding:clamp(48px,7vw,96px) clamp(24px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.arc .closed{display:inline-block;align-self:flex-start;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#ecebe7;color:#4a4f52;margin-bottom:18px}
+@media(max-width:860px){.arc{grid-template-columns:minmax(0,1fr)}.arc .ph{min-height:300px}}
+
+/* stories */
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:46px}
+@media(max-width:860px){.people{grid-template-columns:minmax(0,1fr)}}
+.person{background:var(--paper);border-radius:20px;overflow:hidden;cursor:default;position:relative}
+.person .pf{position:relative;aspect-ratio:1/1.05;overflow:hidden;background:#ccc}
+.person .pf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .08s}
+.person .pf img.g{opacity:0}
+.person .pf .cls{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font:12px/1.55 var(--mono);color:#fff;background:linear-gradient(0deg,rgba(120,0,10,.85),rgba(120,0,10,0));opacity:0;transition:opacity .15s}
+.person.rev .pf img.g{opacity:1}.person.rev .pf img.n{opacity:0}
+.person.rev .pf .cls{opacity:1}
+.person.rev{animation:jit .18s steps(2) 3}
+@keyframes jit{50%{transform:translate(3px,-2px)}}
+.person .q{padding:22px 22px 26px}
+.person blockquote{margin:0 0 14px;font-size:17px;line-height:1.55;letter-spacing:-.005em}
+.person cite{font-style:normal;color:var(--mute);font-size:14px}
+.person.rev blockquote{color:#7a0c19}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--ink)}
+@media(max-width:960px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.news{grid-template-columns:minmax(0,1fr)}}
+.nw{padding:22px 22px 30px 0;border-bottom:1px solid var(--line);text-align:left;background:none;border-left:0;border-top:0;border-right:0;color:var(--ink);display:flex;flex-direction:column;gap:10px}
+.nw+.nw{padding-left:22px;border-left:1px solid var(--line)}
+@media(max-width:560px){.nw+.nw{padding-left:0;border-left:0}}
+.nw time{font:13px var(--lat);color:var(--mute)}
+.nw h3{font-size:18px;line-height:1.4;margin:0}
+.nw span{font-size:14px;color:var(--mute)}
+.nw:hover h3{color:var(--acc)}
+
+/* careers */
+.careers{background:#e6e6e1}
+.car-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end}
+@media(max-width:860px){.car-top{grid-template-columns:minmax(0,1fr)}}
+.car-img{border-radius:20px;overflow:hidden;aspect-ratio:21/9;margin-top:48px;position:relative}
+.car-img img{width:100%;height:100%;object-fit:cover}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+@media(max-width:860px){.roles{grid-template-columns:minmax(0,1fr)}}
+.role{background:var(--paper);border-radius:20px;padding:28px 26px 30px;display:flex;flex-direction:column;gap:10px}
+.role .n{font:500 13px var(--lat);color:var(--acc)}
+.role p{margin:0;color:#3a3f42;font-size:15.5px}
+.role ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:14.5px}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
+.perks li{background:var(--paper);border-radius:999px;padding:10px 16px;font-size:14.5px}
+.apply{margin-top:40px;background:var(--deep);color:#fff;border-radius:20px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px}
+@media(max-width:860px){.apply{grid-template-columns:minmax(0,1fr)}}
+.apply h3{font-size:26px}
+.apply p{color:#aab0b3;margin:0}
+form.ap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+form.ap label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#aab0b3}
+form.ap .full{grid-column:1/-1}
+input,select{font:16px var(--sans);padding:12px 14px;min-height:46px;border-radius:12px;border:1px solid #33393c;background:#15191b;color:#fff}
+.ap-out{grid-column:1/-1;font:13px/1.7 var(--mono);color:#4fd1c5;min-height:1.7em;white-space:pre-wrap}
+.ap-out .r{color:var(--red)}
+
+/* footer */
+footer{background:var(--deep);color:#9aa0a3;font-size:14px;padding:64px 0 36px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+@media(max-width:760px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer h4{color:#fff;font-size:14px;margin:0 0 14px;font-weight:600}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+footer li a,footer li button{text-decoration:none;color:#9aa0a3;background:none;border:0;padding:6px 0;font-size:14px;text-align:left;min-height:32px}
+footer li a:hover,footer li button:hover{color:#fff}
+footer .logo{color:#fff;margin-bottom:16px}
+.status{display:inline-flex;align-items:center;gap:8px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:#34d399}
+.legal{border-top:1px solid #23282b;margin-top:48px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.legal .dot{color:#1d2225;cursor:pointer;background:none;border:0;padding:0 4px;font-size:13px}
+.legal .dot:hover{color:#3a1218}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,10,11,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.sheet{background:var(--paper);border-radius:20px;max-width:720px;width:100%;max-height:88vh;overflow:auto;padding:clamp(24px,4vw,44px);position:relative}
+.sheet .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:#efefeb;font-size:22px;line-height:1}
+.sheet h2{font-size:clamp(24px,3vw,32px);margin-right:40px}
+.sheet .meta{font:13px var(--lat);color:var(--mute);margin-bottom:20px}
+.pr p{margin:0 0 14px;line-height:1.8}
+.rd{background:var(--ink);color:transparent;border-radius:2px;cursor:pointer;padding:0 2px;transition:background .3s,color .3s;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.rd:hover{background:#333}
+.rd.open{background:#fde2e5;color:#9b0d20;cursor:text}
+.sheet.dk{background:#0b0d0e;color:#cfd4d6}
+.sheet.dk .x{background:#1b1f21;color:#fff}
+.layers{display:grid;gap:0;margin-top:10px;border-top:1px solid var(--line)}
+.ly{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;align-items:center;background:none;border-left:0;border-right:0;border-top:0;text-align:left;color:var(--ink);min-height:44px}
+.ly b{font:500 13px var(--lat)}
+.ly .ok{color:#0f9d6a;font-size:13px}
+.ly.x .ok{color:var(--red)}
+.ly.x{cursor:pointer}
+.murmur{font:13px/1.9 var(--mono);color:#7d2a33;margin-top:18px;max-height:0;overflow:hidden;transition:max-height 1.2s}
+.murmur.open{max-height:1200px}
+
+/* search */
+.srch{max-width:720px}
+.srch input{width:100%;background:#f4f4f1;color:var(--ink);border-color:var(--line);font-size:18px}
+.sres{margin-top:18px;display:grid;gap:10px}
+.sres a,.sres div{display:block;padding:14px 16px;border-radius:12px;background:#f4f4f1;text-decoration:none;font-size:15px}
+.sres small{display:block;color:var(--mute);font-size:13px}
+.sres .bad{background:#150a0c;color:#ff5a6e;font-family:var(--mono);font-size:13.5px}
+
+/* chat */
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:60;min-height:52px;border-radius:999px;border:0;background:var(--ink);color:#fff;padding:0 20px 0 14px;display:flex;align-items:center;gap:10px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+@media(max-width:600px){.chat-fab{font-size:0;padding:0 12px;gap:0;width:52px;justify-content:center}}
+.chat-fab .av{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8ff3e8,var(--acc) 60%,#064a46)}
+.chat{position:fixed;right:20px;bottom:84px;z-index:61;width:min(380px,calc(100vw - 40px));height:min(540px,calc(100vh - 120px));background:var(--paper);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.25);display:none;flex-direction:column;overflow:hidden}
+.chat.open{display:flex}
+.chat .top{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.chat .top b{display:block;font-size:15px}.chat .top small{color:var(--mute);font-size:12.5px}
+.chat .top .av{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8ff3e8,var(--acc) 60%,#064a46);flex:none}
+.chat .top button{margin-left:auto;width:40px;height:40px;border:0;background:none;font-size:22px}
+.msgs{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.m{max-width:84%;padding:10px 14px;border-radius:16px;background:#f0f0ec;line-height:1.5;white-space:pre-wrap}
+.m.me{align-self:flex-end;background:var(--ink);color:#fff}
+.m.bad{background:#140809;color:#ff5a6e;font-family:var(--mono);font-size:13.5px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 10px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;min-height:36px}
+.chat form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.chat form input{flex:1;background:#f4f4f1;color:var(--ink);border-color:var(--line)}
+.chat form button{border:0;background:var(--ink);color:#fff;border-radius:12px;padding:0 16px;min-height:46px}
+.chat.broken .top .av{background:radial-gradient(circle at 35% 35%,#ffb3bc,var(--red) 60%,#3a0009)}
+
+/* clearance toast */
+.clr{position:fixed;left:20px;bottom:20px;z-index:62;background:#0c0e0f;color:#e6e9ea;border-radius:14px;padding:12px 16px 12px 14px;font:12.5px/1.5 var(--mono);display:none;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.3);border:1px solid #2a1014;min-height:44px;cursor:pointer}
+.clr.on{display:flex}
+.clr i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1s steps(2) infinite;flex:none}
+@keyframes blink{50%{opacity:.15}}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%) translateY(-20px);z-index:95;background:#0c0e0f;color:#fff;border-left:3px solid var(--red);padding:12px 18px;font:13px/1.55 var(--mono);opacity:0;transition:.35s;pointer-events:none;max-width:calc(100vw - 32px);border-radius:6px}
+.toast.on{opacity:1;transform:translateX(-50%)}
+
+/* dossier */
+.dossier{position:fixed;inset:0;z-index:100;background:#070809;color:#c9cfd2;display:none;overflow:auto;font-family:var(--sans)}
+.dossier.open{display:block}
+.dossier::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);z-index:1}
+.dz{max-width:1100px;margin:0 auto;padding:28px clamp(16px,4vw,40px) 80px;position:relative;z-index:2}
+.warn{border:1px solid #5a0f19;background:#1a0407;color:#ff8b98;padding:14px 18px;font:13px/1.7 var(--mono);border-radius:6px}
+.warn b{color:#fff;background:var(--red);padding:1px 6px;margin-right:8px}
+.dz .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 28px;flex-wrap:wrap}
+.dz .bar h2{font-size:clamp(26px,3.4vw,40px);margin:0;color:#fff}
+.dz .bar .btns{display:flex;gap:8px;flex-wrap:wrap}
+.dbtn{border:1px solid #3a4043;background:#101315;color:#e6e9ea;border-radius:8px;min-height:44px;padding:0 16px;font:13px var(--mono)}
+.dbtn.red{border-color:var(--red);background:var(--red);color:#fff}
+.intro{font-size:17px;line-height:1.85;color:#d9dee0;max-width:46em;margin-bottom:34px}
+.intro em{font-style:normal;color:#ff6b7c}
+.frags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.frags{grid-template-columns:minmax(0,1fr)}}
+.frag{border:1px solid #23292c;background:#0d1012;border-radius:10px;padding:22px 22px 24px}
+.frag h3{color:#fff;font-size:19px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.frag h3 small{font:12px var(--mono);color:#5d666a}
+.frag p{margin:8px 0 0;line-height:1.8;font-size:15.5px}
+.frag p,.intro,.warn{word-break:normal}.frag.lock p{color:transparent;background:repeating-linear-gradient(0deg,#1c2124 0 1.15em,transparent 1.15em 1.8em);user-select:none}
+.frag.lock .hint{color:#6f797d;font:12.5px/1.6 var(--mono);margin-top:12px}
+.frag .hint{display:none}.frag.lock .hint{display:block}
+.frag.wide{grid-column:1/-1}
+.roles-d{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:760px){.roles-d{grid-template-columns:minmax(0,1fr)}}
+.roles-d div{background:#121618;border-radius:8px;padding:14px 16px;font-size:14.5px;line-height:1.7}
+.roles-d b{color:#4fd1c5;display:block;margin-bottom:4px}
+.grades{display:grid;gap:8px;margin-top:14px}
+.grades div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;background:#140a0c;border-left:3px solid var(--red);padding:12px 14px;font-size:14.5px;line-height:1.7}
+.grades b{color:#ff8b98;font-family:var(--mono);font-size:13px}
+@media(max-width:560px){.grades div{grid-template-columns:minmax(0,1fr)}}
+
+/* operator console */
+.ops{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;margin-bottom:34px}
+@media(max-width:860px){.ops{grid-template-columns:minmax(0,1fr)}}
+.panel{border:1px solid #1f2a2c;background:#0a0f10;border-radius:10px;padding:16px;font-family:var(--mono);font-size:12.5px}
+.panel h4{margin:0 0 12px;color:#4fd1c5;font-weight:400;font-size:12px}
+#radar{width:100%;aspect-ratio:1/1;display:block;max-height:380px}
+.vit{display:grid;gap:12px}
+.vr{display:grid;grid-template-columns:86px minmax(0,1fr) 52px;gap:10px;align-items:center}
+.vr .tr{height:6px;background:#162022;border-radius:3px;overflow:hidden}
+.vr .tr i{display:block;height:100%;background:#4fd1c5;transition:width .8s}
+.vr.hot .tr i{background:var(--red)}
+.comms{height:210px;overflow:auto;line-height:1.75;color:#9fb3b6;margin-top:14px;border-top:1px solid #1f2a2c;padding-top:10px}
+.comms .o{color:#4fd1c5}.comms .l{color:#e6e9ea}.comms .p{color:#c6b98a}.comms .g{color:#ff5a6e}
+
+/* login */
+.login{max-width:420px}
+.login form{display:grid;gap:12px;margin-top:10px}
+.login input{background:#f4f4f1;color:var(--ink);border-color:var(--line)}
+.login .err{color:var(--red);font:13px var(--mono);min-height:1.6em}
+
+/* ===== LIMBO MODE ===== */
+body.limbo{background:#060707;color:#b9c0c2;cursor:crosshair}
+body.limbo header{background:rgba(6,7,7,.8);border-color:#1b0b0e;top:52px}body.limbo .ticker{visibility:hidden}
+body.limbo .logo,body.limbo nav.main a{color:#8a9194}
+body.limbo .mark::after{background:var(--red)}
+body.limbo .stats,body.limbo .arc,body.limbo .person,body.limbo .role,body.limbo .careers,body.limbo .perks li{background:#0b0d0e;color:#a9b0b2}
+body.limbo .stat,body.limbo .feat,body.limbo .news,body.limbo .nw{border-color:#22161a}
+body.limbo .lead,body.limbo .role p,body.limbo .nw h3{color:#9aa1a3}
+body.limbo .kicker{color:var(--red)}
+body.limbo img{filter:grayscale(.55) contrast(1.25) brightness(.7)}
+body.limbo main section:nth-of-type(3) .wrap{transform:scaleX(-1)}
+body.limbo .people{transform:skewY(-2deg)}
+body.limbo h2{animation:shake 3.2s infinite;text-shadow:2px 0 rgba(227,18,47,.7),-2px 0 rgba(79,209,197,.4)}
+body.limbo .hero h1{letter-spacing:.02em}
+body.limbo .chat-fab{background:#2a0409}
+@keyframes shake{0%,92%,100%{transform:none}93%{transform:translate(4px,-1px) skewX(8deg)}95%{transform:translate(-3px,2px)}97%{transform:translate(2px,0) skewX(-6deg)}}
+#trail{position:fixed;inset:0;z-index:80;pointer-events:none;display:none;mix-blend-mode:screen}
+body.limbo #trail{display:block}
+.dive-hud{position:fixed;left:0;right:0;top:0;z-index:85;display:none;background:rgba(10,2,4,.86);border-bottom:1px solid #4a0a13;font:12.5px/1.5 var(--mono);color:#ff8b98}
+body.limbo .dive-hud{display:block}
+.dive-hud .wrap{display:flex;gap:18px;align-items:center;min-height:52px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dive-hud .rx{flex:1;color:#e6e9ea;min-width:200px}
+.dive-hud button{border:1px solid var(--red);background:transparent;color:#fff;border-radius:6px;min-height:40px;padding:0 14px;font:12.5px var(--mono)}
+.float{position:fixed;z-index:79;pointer-events:none;font:14px var(--mono);color:rgba(255,120,135,.55);white-space:nowrap;animation:fl 9s linear forwards}
+@keyframes fl{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(-120px) translateX(30px)}}
+.vign{position:fixed;inset:0;z-index:84;pointer-events:none;box-shadow:inset 0 0 180px 40px rgba(160,0,20,.0);transition:box-shadow .3s}
+.vign.hit{box-shadow:inset 0 0 220px 80px rgba(200,0,25,.75)}
+.scratch{position:fixed;left:0;right:0;top:0;height:46vh;z-index:83;pointer-events:none;opacity:0;background:
+ linear-gradient(104deg,transparent 48.6%,rgba(0,0,0,.9) 49%,rgba(120,0,15,.8) 49.4%,transparent 49.8%),
+ linear-gradient(101deg,transparent 52.2%,rgba(0,0,0,.9) 52.5%,rgba(120,0,15,.8) 52.9%,transparent 53.3%),
+ linear-gradient(99deg,transparent 55.8%,rgba(0,0,0,.9) 56.1%,rgba(120,0,15,.8) 56.4%,transparent 56.8%);transition:opacity .6s}
+.scratch.on{opacity:1}
+.flash{position:fixed;inset:0;z-index:120;background:#000;pointer-events:none;opacity:0}
+.flash.on{animation:fla .9s steps(6)}
+@keyframes fla{0%{opacity:1}30%{opacity:.2}45%{opacity:1}70%{opacity:.5}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!--
+  ==========================================================
+  NEXTDYNE Corporate Web v12.4 — build 2058.11.03
+  ----------------------------------------------------------
+  [PMC 내부 메모 / 삭제 요망]
+  포털 점검용 계정 남겨둠. 점검 끝나면 지워.
+    ID : PMC-OP-0417
+    PW : 우리가 마지막으로 휴가를 보낸 곳. 소문자로.
+  ...아무도 거기서 돌아오지 않았잖아.
+  ==========================================================
+-->
+<div class="ticker" aria-hidden="true"><div class="run" id="tickRun"></div></div>
+
+<header>
+  <div class="wrap hd">
+    <button class="logo" id="logo" aria-label="NEXTDYNE 홈"><span class="mark"></span>NEXTDYNE</button>
+    <nav class="main" aria-label="주요 메뉴">
+      <a href="#port">뉴럴 포트</a><a href="#safety">안전</a><a href="#prime">넥스트다인 프라임</a><a href="#stories">사람들</a><a href="#newsroom">뉴스룸</a><a href="#careers">채용</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="openSearch" aria-label="검색"><i></i></button>
+      <a class="btn" href="#port">이식 예약</a>
+    </div>
+  </div>
+</header>
+
+<div class="dive-hud" aria-live="polite"><div class="wrap">
+  <span id="hudDepth">다이브 · 림보 ?층</span><span id="hudMind">정신 오염도 4%</span><span id="hudBpm">심박 92</span>
+  <span class="rx" id="hudRx">[본부] 연결 확인. 들려요? 천천히 움직여요.</span>
+  <button id="exitDive">출구 요청</button>
+</div></div>
+
+<main>
+<div class="hero" id="top">
+  <img data-src="hero" alt="밤의 거대 도시 전경" id="heroImg">
+  <div class="wrap">
+    <small>뉴럴 포트 N7 · 지금 전 세계 출시</small>
+    <h1 data-m="생각이 곧 생각이 곧 생각이 곧 생각이">생각하는 순간, 세계가 응답합니다.</h1>
+    <p>검색도, 화면도, 기다림도 없이. 넥스트다인 뉴럴 포트는 당신의 신경을 세계의 지식과 감각에 잇습니다. 61억 명이 이미 그 차이를 살고 있습니다.</p>
+    <div class="cta"><a class="btn light" href="#port">뉴럴 포트 알아보기</a><a class="btn line-l" href="#prime">넥스트다인 프라임</a></div>
+  </div>
+  <div class="caption">사진 · 네오 서울 3구역, 연결 밀도 99.4%</div>
+</div>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b id="users">6,120,488,301</b><span>현재 연결된 사용자</span></div>
+  <div class="stat"><b>80%</b><span>전 세계 신경망 점유율</span></div>
+  <div class="stat"><b>0.3ms</b><span>평균 사고-응답 지연</span></div>
+  <div class="stat click" id="uptime" title=""><b>99.9997%</b><span>연결 안정성</span></div>
+</div></div>
+
+<section id="port">
+  <div class="wrap split">
+    <div class="ph"><img data-src="port" alt="뉴럴 포트 칩 확대 사진"><span class="tag">뉴럴 포트 N7 · 7nm 신경 인터페이스</span></div>
+    <div>
+      <p class="kicker">뉴럴 포트 N7</p>
+      <h2 data-m="몸 몸 몸 몸은 어디 있어요 어디 있어요">손끝의 감각까지, 하나로.</h2>
+      <p class="lead">뉴럴 포트는 뇌신경을 네트워크에 직접 연결하는 칩입니다. N7은 혈관을 통해 주입되는 나노 소자로 말초신경계까지 동기화해, 가상현실 속 바람의 온도와 손끝의 질감까지 현실과 구분할 수 없게 만듭니다.</p>
+      <div class="feats">
+        <div class="feat"><b>사고 검색</b><p>떠올리는 순간 답이 도착합니다. 입력 장치는 더 이상 필요하지 않습니다.</p></div>
+        <div class="feat"><b>전신 동기화</b><p>나노 소자 '뉴로 더스트'가 전신 말초신경과 동기화됩니다.<sup class="fn">*1</sup></p></div>
+        <div class="feat"><b>완전 감각 VR</b><p>넥스트다인 가상 권역 어디서나 오감 100% 재현.</p></div>
+        <div class="feat"><b>시술</b><p>비수술 혈관 주입 18분. 흉터도, 회복 기간도 없습니다.</p></div>
+        <div class="feat"><b>보증</b><p>평생 보증. 이식 후 해지는 지원되지 않습니다.<sup class="fn">*2</sup></p></div>
+      </div>
+      <p class="fine" id="fine">*1 동기화 정도는 개인의 신경 밀도에 따라 달라질 수 있습니다. <span class="ghost" id="ghost1">동기화가 완료된 사용자의 육체는 분자 단위에서 반(半) 디지털화되며, 원래 상태로 되돌릴 수 없습니다. 바이러스 감염 시 육체는 보호 대상에서 제외됩니다.</span><br>*2 세부 사항은 이용약관 제41조를 참조하세요. <span class="ghost">제41조: 사용자의 기억은 넥스트다인의 자산으로 분류된다.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="safety" id="safety">
+  <div class="wrap">
+    <p class="kicker">안전 종료 프로토콜 SSP</p>
+    <h2 data-m="끊어져요 끊어져요 끊어져요 끊어져요">위협은 0.02초 안에 끝납니다.</h2>
+    <p class="lead">바이러스가 뉴럴 포트에 닿는 순간, 넥스트다인의 메인 AI '프라임 코어'가 즉시 연결을 안전하게 종료합니다. 당신의 데이터는 단 1바이트도 사라지지 않습니다.</p>
+    <div class="sim">
+      <div class="stage" id="stage">
+        <img data-src="subject" alt="뉴럴 포트 사용자" id="subjImg">
+        <canvas id="dissolve"></canvas>
+        <div class="hud"><span id="hudL">SUBJECT 0x3FA1 · SYNC 100%</span><span id="hudR">정상</span></div>
+      </div>
+      <div>
+        <div class="steps" id="steps">
+          <div class="step"><span class="t">01</span><span>감염 징후 감지</span><span class="s">0.004s</span></div>
+          <div class="step"><span class="t">02</span><span>프라임 코어 판단</span><span class="s">0.009s</span></div>
+          <div class="step"><span class="t">03</span><span>연결 안전 종료</span><span class="s">0.016s</span></div>
+          <div class="step"><span class="t">04</span><span>데이터 보존 완료</span><span class="s">0.020s</span></div>
+        </div>
+        <div class="log" id="simLog">시뮬레이션을 실행하면 SSP가 작동하는 과정을 볼 수 있습니다.</div>
+        <button class="btn light" id="runSim">시뮬레이션 실행</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="prime" id="prime">
+  <img class="bgimg" data-src="prime" alt="태평양 위의 인공섬 본사">
+  <div class="wrap">
+    <div>
+      <p class="kicker">넥스트다인 프라임</p>
+      <h2 data-m="바다 밑 바다 밑 바다 밑 밑 밑 밑">태평양 한가운데, 인류의 다음 수도.</h2>
+      <p class="lead">어느 나라의 영토도 아닌 바다 위, 넥스트다인 프라임은 전 세계 신경망의 80%를 운영하는 심장입니다. 62,000명의 연구자와 엔지니어가 가장 안전한 연결을 위해 이곳에서 일합니다.</p>
+      <p class="coord">N 00°00′00″ · W 160°00′00″ · 해발 42m · 지하 심도 비공개</p>
+    </div>
+    <div class="floors" id="floors">
+      <h3>캠퍼스 안내</h3>
+      <div class="fl"><b>L40</b><span>프라임 코어 관제실</span></div>
+      <div class="fl"><b>L12</b><span>뉴럴 인터페이스 연구소</span></div>
+      <div class="fl"><b>L01</b><span>방문자 센터 · 이식 클리닉</span></div>
+      <div class="fl"><b>B01</b><span>해수 냉각 데이터 센터</span></div>
+      <button class="fl x" id="b7"><b>B07</b><span id="b7t">관계자 외 출입 금지</span></button>
+    </div>
+  </div>
+</section>
+
+<div class="arc" id="arcadia">
+  <div class="ph"><img data-src="arcadia" alt="아카디아 레지던스 가상 휴양지"></div>
+  <div class="tx">
+    <span class="closed">운영 종료</span>
+    <p class="kicker">아카디아 레지던스</p>
+    <h2 data-m="여기 너무 추워요 여기 너무 추워요">다시 만날 날을 기다리며.</h2>
+    <p class="lead">귀빈만을 위해 설계된 가상 휴양지 아카디아 레지던스는 2056년의 사고 이후 운영을 종료했습니다. 넥스트다인은 피해 고객 모두가 일상으로 돌아올 때까지 곁을 지켰고, 그 약속을 지켰습니다.</p>
+    <p style="margin-top:22px"><button class="btn ghost" data-news="0">사고 관련 공식 입장문</button></p>
+  </div>
+</div>
+
+<section id="stories">
+  <div class="wrap">
+    <p class="kicker">넥스트다인과 함께하는 사람들</p>
+    <h2 data-m="이전과 똑같아요 똑같아요 똑같아요">연결 이후, 삶은 더 선명해졌습니다.</h2>
+    <p class="lead">리턴 케어 프로그램을 통해 일상으로 돌아온 고객들의 이야기입니다.</p>
+    <div class="people" id="people"></div>
+    <p class="fine" style="margin-top:18px">실제 고객의 동의를 받아 게재한 후기입니다. 사진에 마우스를 올리거나 눌러 자세히 보세요.</p>
+  </div>
+</section>
+
+<section id="newsroom" style="background:var(--paper)">
+  <div class="wrap">
+    <p class="kicker">뉴스룸</p>
+    <h2>넥스트다인 소식</h2>
+    <div class="news" id="news"></div>
+  </div>
+</section>
+
+<section class="careers" id="careers">
+  <div class="wrap">
+    <div class="car-top">
+      <div>
+        <p class="kicker">채용 · 자산관리센터 PMC</p>
+        <h2 data-m="내려가요 내려가요 내려가요 아래로">세상이 잠든 사이, 연결을 지키는 사람들.</h2>
+      </div>
+      <p class="lead">자산관리센터(Property Management Center)는 넥스트다인의 핵심 자산을 회수하고 보호하는 전문 조직입니다. 본사 지하에서 근무하며, 작전은 본부 1명과 현장 2인 1조로 운영됩니다.</p>
+    </div>
+    <div class="car-img"><img data-src="pmc" alt="자산관리센터 작전 구역"></div>
+    <div class="roles">
+      <div class="role"><span class="n">본부</span><h3>오퍼레이터</h3><p>현장을 실시간으로 지도화하고, 두 명의 동료가 안전하게 돌아오도록 길을 안내합니다. 팀의 생명줄입니다.</p><ul><li>실시간 공간 매핑 경험</li><li>동료의 생체 신호 모니터링</li><li>위기 상황 무전 지휘</li></ul></div>
+      <div class="role"><span class="n">현장</span><h3>리더</h3><p>현장의 가장 앞에서 길을 열고, 본부와 교신하며 작전의 방향을 결정합니다.</p><ul><li>최상급 신체 능력</li><li>근접 대응 훈련 이수</li><li>고강도 감각 피드백 적응</li></ul></div>
+      <div class="role"><span class="n">현장</span><h3>파트너</h3><p>리더의 등을 지키며 후방 경계와 화력 지원을 맡습니다. 원거리 장비와 투척 장비를 다룹니다.</p><ul><li>원거리 장비 운용 자격</li><li>후방 경계 및 서포트</li><li>침착한 상황 판단</li></ul></div>
+    </div>
+    <ul class="perks">
+      <li>군용 뉴럴 포트 무상 이식</li><li>작전 중 신체 손상 0건</li><li>통증 회복 휴가</li><li>기억 관리 상담 상시 지원</li><li>본사 지하 전용 숙소</li>
+    </ul>
+    <div class="apply">
+      <div><h3>지금 지원하세요</h3><p>지원서는 뉴럴 포트 ID로 즉시 심사됩니다. 채용 문의: 담당 PMC-OP-0417</p></div>
+      <form class="ap" id="apForm">
+        <label>이름<input id="apName" autocomplete="name" required></label>
+        <label>뉴럴 포트 ID<input id="apId" placeholder="NP-0000-0000" required></label>
+        <label class="full">지원 직무<select id="apRole"><option>오퍼레이터</option><option>리더</option><option>파트너</option></select></label>
+        <button class="btn light full" type="submit">지원서 제출</button>
+        <div class="ap-out" id="apOut" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><span class="logo"><span class="mark"></span>NEXTDYNE</span><p style="margin:0;max-width:22em">넥스트다인 프라임, 태평양 공해 인공섬 1<br>고객지원 · 뉴럴 포트로 '다인'을 떠올리세요</p></div>
+      <div><h4>제품</h4><ul><li><a href="#port">뉴럴 포트 N7</a></li><li><a href="#safety">안전 종료 프로토콜</a></li><li><a href="#arcadia">가상 권역</a></li></ul></div>
+      <div><h4>회사</h4><ul><li><a href="#prime">넥스트다인 프라임</a></li><li><a href="#newsroom">뉴스룸</a></li><li><a href="#careers">채용</a></li></ul></div>
+      <div><h4>지원</h4><ul><li><button id="openStatus"><span class="status">시스템 상태 · 정상</span></button></li><li><button id="openLogin">임직원 포털</button></li><li><button id="openChat2">고객지원 '다인'</button></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2058 NEXTDYNE Corporation. 모든 연결은 기록됩니다.</span><span>개인정보처리방침 · 이용약관 · 자산 보호 정책<button class="dot" id="dot" aria-label="숨겨진 링크">L∞</button></span></div>
+  </div>
+</footer>
+
+<!-- modals -->
+<div class="modal" id="mNews" role="dialog" aria-modal="true" aria-labelledby="nTitle"><div class="sheet"><button class="x" data-close aria-label="닫기">×</button><div class="meta" id="nMeta"></div><h2 id="nTitle"></h2><div class="pr" id="nBody"></div></div></div>
+
+<div class="modal" id="mStatus" role="dialog" aria-modal="true" aria-labelledby="sTitle"><div class="sheet"><button class="x" data-close aria-label="닫기">×</button><div class="meta">실시간 · 마지막 갱신 방금 전</div><h2 id="sTitle">시스템 상태</h2><p style="margin:0 0 8px;color:var(--mute)">모든 서버 계층이 정상 운영 중입니다.</p>
+<div class="layers">
+  <div class="ly"><b>L0</b><span>사용자 인터페이스 계층</span><span class="ok">정상</span></div>
+  <div class="ly"><b>L1</b><span>사고 검색 · 지식 그래프</span><span class="ok">정상</span></div>
+  <div class="ly"><b>L2</b><span>가상 권역 렌더링</span><span class="ok">정상</span></div>
+  <div class="ly"><b>L3</b><span>감각 동기화 중계</span><span class="ok">정상</span></div>
+  <div class="ly"><b>L4–L8</b><span>기억 백업 · 아카이브</span><span class="ok">정상</span></div>
+  <button class="ly x" id="lInf"><b>L∞</b><span>최하층 아카이브 <small style="color:var(--mute)">(연결 수 61,204,113)</small></span><span class="ok">응답 없음</span></button>
+</div>
+<div class="murmur" id="murmur"></div>
+</div></div>
+
+<div class="modal" id="mSearch" role="dialog" aria-modal="true" aria-label="검색"><div class="sheet srch"><button class="x" data-close aria-label="닫기">×</button><h2>무엇을 찾고 계신가요?</h2><input id="q" placeholder="예: 뉴럴 포트 이식 비용" autocomplete="off"><div class="sres" id="sres"></div></div></div>
+
+<div class="modal" id="mLogin" role="dialog" aria-modal="true" aria-labelledby="lgT"><div class="sheet login"><button class="x" data-close aria-label="닫기">×</button><div class="meta">NEXTDYNE INTRANET</div><h2 id="lgT">임직원 포털</h2><form id="lgForm"><input id="lgId" placeholder="사번" autocomplete="username"><input id="lgPw" type="password" placeholder="비밀번호" autocomplete="current-password"><div class="err" id="lgErr" aria-live="polite"></div><button class="btn" type="submit">로그인</button></form></div></div>
+
+<div class="chat" id="chat" role="dialog" aria-label="고객지원 다인">
+  <div class="top"><span class="av"></span><div><b id="chatName">다인</b><small id="chatSub">넥스트다인 고객지원 AI · 온라인</small></div><button id="closeChat" aria-label="닫기">×</button></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+  <form id="chatForm"><input id="chatIn" placeholder="메시지를 입력하세요" autocomplete="off"><button type="submit">전송</button></form>
+</div>
+<button class="chat-fab" id="chatFab"><span class="av"></span>무엇을 도와드릴까요?</button>
+
+<button class="clr" id="clr"><i></i><span id="clrT">비인가 열람 감지 · 기밀 조각 0/7</span></button>
+<div class="toast" id="toast"></div>
+
+<div class="dossier" id="dossier" role="dialog" aria-modal="true" aria-labelledby="dzT">
+  <div class="dz">
+    <div class="warn"><b>경고</b>본 문서는 넥스트다인 프라임의 자산 보호 및 리스크 관리를 위한 내용을 담고 있습니다. 외부 유출 시 즉시 소거 조치됩니다.</div>
+    <div class="bar"><h2 id="dzT">PMC 내부 문서 · 열람 등급 <span id="dzLv">0</span>/7</h2><div class="btns"><button class="dbtn red" id="diveBtn">다이브 개시</button><button class="dbtn" id="closeDz">문서 닫기</button></div></div>
+    <div id="opsWrap"></div>
+    <div class="intro">근미래, 넥스트다인이 개발한 '뉴럴 포트'가 세상에 파문을 일으켰다. 사람들은 생각만으로 정보를 불러오고 가상현실을 누리며, 이전과 비교할 수 없는 완벽한 생활에 빠르게 적응했다.<br><br>그러나 2년 전, 귀빈 전용으로 설계된 가상현실 휴양지가 갑작스레 붕괴되는 일이 일어났다. 접속해 있던 수십 명의 육체가 허공으로 증발하고 기억은 서버 아래로 가라앉는 초유의 사태에도, 넥스트다인은 <em>이를 예상했다는 듯</em> 빠르게 '자산관리센터<small style="font-size:11px;color:#7d868a">(Property Management Center, 통칭 센터)</small>'를 투입해 상황을 수습했다. 추후 이 사건은 반기술주의 단체에 의한 테러로 언론에 보도되며 사람들의 머릿속에서 잊혀져 가는 듯했으나ㅡ <em>그것은 시작일 뿐이었다.</em></div>
+    <div class="frags" id="frags"></div>
+  </div>
+</div>
+
+<canvas id="trail"></canvas>
+<div class="vign" id="vign"></div>
+<div class="scratch" id="scratch"></div>
+<div class="flash" id="flash"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const IMG={hero:'img/hero.jpg',port:'img/port.jpg',subject:'img/subject.jpg',prime:'img/prime.jpg',arcadia:'img/arcadia.jpg',pmc:'img/pmc.jpg',p1:'img/p1.jpg',p2:'img/p2.jpg',p3:'img/p3.jpg',g1:'img/g1.jpg',g2:'img/g2.jpg',g3:'img/g3.jpg',ghero:'img/g-hero.jpg',gprime:'img/g-prime.jpg',garcadia:'img/g-arcadia.jpg',gpmc:'img/g-pmc.jpg',gport:'img/g-port.jpg',behind:'img/behind.jpg'};
+const src=k=>(window.NXD_IMG&&window.NXD_IMG[k])||IMG[k];
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=src(i.dataset.src));
+
+/* ---------- storage ---------- */
+const store={get(k,d){try{const v=localStorage.getItem('nxd_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('nxd_'+k,JSON.stringify(v))}catch(e){}}};
+
+/* ---------- lore fragments ---------- */
+const FR=[
+ {id:'port',t:'뉴럴 포트',c:'NEURAL PORT',p:'뇌신경을 인터넷에 연결하는 칩. 말초신경계까지 완벽하게 동기화하려는 목적으로 사용자의 혈관을 통해 나노 소자를 주입하여 육체를 반(半) 디지털화시킨다.',h:'작은 글씨는 작게 읽히기를 원하지 않는다. 빈칸을 긁어보라.'},
+ {id:'syncout',t:'싱크아웃',c:'SYNC-OUT',p:'뉴럴 포트가 바이러스에 감염된 경우 넥스트다인의 메인 AI가 즉시 셧다운 조치를 내려 나노 소자들이 사용자의 분자 결합을 끊어버린다. 이때 육체는 픽셀처럼 조각나 증발하고, 기억=데이터는 림보로 떨어진다.',h:'"안전 종료"가 실제로 무엇을 종료하는지 직접 실행해 보라.'},
+ {id:'nextdyne',t:'넥스트다인',c:'NEXTDYNE PRIME',p:'전 세계 신경망의 80%를 독점한 초거대 기업. 본사 \'넥스트다인 프라임\'은 태평양 한가운데 거대한 인공섬에 위치해 있다. 싱크아웃에서 구조한 데이터를 인공 육체에 담아, 사망한 기억을 소거 후 피해자를 이전의 삶으로 돌려보내는 일을 비밀리에 신속히 수행한다.',h:'안내도에 적히지 않은 층이 있다.'},
+ {id:'limbo',t:'림보',c:'LIMBO',p:'서버의 맨 밑바닥, 자연스레 생겨난 쓰레기장. 사용자들의 데이터가 한데 섞여 현실을 모방하지만 그 형태가 온전치 않고 비틀려 있다. 공간의 왜곡뿐 아니라 생명체의 형태를 갖춘 존재들(글리치)이 침입자를 위협한다.',h:'모든 계층이 정상이라면, 왜 하나는 대답하지 않는가.'},
+ {id:'arcadia',t:'아카디아 사건',c:'INCIDENT 2056-03',p:'2056년 3월, 귀빈 전용 가상 휴양지 아카디아 레지던스 붕괴. 접속자 43명 전원 싱크아웃. 데이터 회수 26명, 미회수 17명은 림보 하층에 잔류. 자산관리센터는 사고 9일 전부터 대기 명령을 받았다. 반기술주의 단체 \'언플러그드\'의 테러라는 발표는 사후에 결정되었다.',h:'공식 입장문의 검은 줄 아래에 진짜 문장이 있다.'},
+ {id:'center',t:'센터',c:'PMC',p:'군용 뉴럴 포트를 통해 림보에 들어가 글리치를 처리하고 데이터를 회수하는 처리반. 본사 지하에 설치된 캡슐에 의해 육체는 두고 의식만 림보로 투입되며(=다이브), 림보에서 입은 부상은 육체에 상처 없이 통증으로 치환된다. 작전 하나당 본부 1명, 현장 2인 1조 체계로 이루어진다.',roles:1,h:'그들은 지금도 사람을 뽑고 있다. 지원해 보라.'},
+ {id:'glitch',t:'글리치',c:'GLITCH',p:'바이러스와 의식이 결합된 변이체. 사용자의 육체적 사망 당시의 고통이 그대로 환상통으로 남아, 그것을 잊기 위해 침입자를 공격해 물어뜯는다. 세 등급으로 분류된다.',grades:1,h:'돌아온 사람들의 얼굴을 오래 들여다보라. 전부.'}
+];
+let found=store.get('found',[]);
+const clr=$('clr'),clrT=$('clrT');
+function renderClr(){if(found.length){clr.classList.add('on');clrT.textContent='비인가 열람 감지 · 기밀 조각 '+found.length+'/7'}}
+function toast(msg,ms){const t=$('toast');t.innerHTML=msg;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),ms||4200)}
+function unlock(id){if(found.includes(id))return;found.push(id);store.set('found',found);renderClr();const f=FR.find(x=>x.id===id);toast('기밀 조각 확보 · <b style="color:#ff8b98">'+f.t+'</b><br><span style="opacity:.7">'+found.length+'/7 · 좌측 하단에서 열람</span>');if(found.length===7)setTimeout(()=>toast('열람 등급 최고. 당신은 너무 많이 알고 있습니다.',5200),4600)}
+renderClr();
+
+function renderFrags(all){
+ $('dzLv').textContent=all?7:found.length;
+ $('frags').innerHTML=FR.map(f=>{const ok=all||found.includes(f.id);
+  let extra='';
+  if(f.roles&&ok)extra='<div class="roles-d"><div><b>오퍼레이터</b>림보의 미로를 실시간으로 맵핑해 현장 요원들의 내비게이션 역할을 한다. 요원들의 정신 오염도와 심박수를 모니터링하며, 출구를 만들거나 글리치의 접근을 레이더로 파악해 무전으로 오더를 내리는 팀의 생명줄.</div><div><b>리더</b>척후 및 메인 전투, 본부 통신 담당. 오퍼레이터와 실시간으로 교신하며 작전의 방향을 결정한다. 압도적인 무력과 신체 능력으로 활로를 뚫는 선봉장.</div><div><b>파트너</b>후방 경계 및 화력 지원. 주로 원거리 화기나 투척 무기를 다루며 서포터 역할을 겸한다.</div></div>';
+  if(f.grades&&ok)extra='<div class="grades"><div><b>마이너</b><span>인간의 형태를 어느 정도 유지. 무작위의 말들을 끝없이 반복하며 무리 지어 배회.</span></div><div><b>페이탈</b><span>인간의 형태를 잃어 관절이 여러 각도로 꺾여 있거나 팔다리가 여러 개로 증식해 있다. 고속으로 벽과 천장을 기어 다님.</span></div><div><b>커널 패닉</b><span>여러 글리치가 한데 엉켜 붙어 형성된 거대 개체. 지나가는 자리마다 흔적을 남기며 오염시킴.</span></div></div>';
+  return '<div class="frag'+(ok?'':' lock')+((f.roles||f.grades)?' wide':'')+'"><h3>'+f.t+'<small>'+(ok?f.c:'REDACTED')+'</small></h3><p>'+f.p+'</p>'+extra+'<div class="hint">단서 · '+f.h+'</div></div>'}).join('');
+}
+let opsTimer=null;
+function openDossier(op){renderFrags(op);$('opsWrap').innerHTML=op?opsHTML():'';$('dossier').classList.add('open');document.body.style.overflow='hidden';if(op)startOps()}
+function closeDossier(){$('dossier').classList.remove('open');document.body.style.overflow='';stopOps()}
+clr.onclick=()=>openDossier(store.get('op',false));
+$('closeDz').onclick=closeDossier;
+
+/* ---------- ticker ---------- */
+const tk=['<b>NXD</b> 4,812.20 <span class="up">+1.24%</span>','뉴럴 포트 N7 펌웨어 7.3.1 배포 중','<b>아시아 권역</b> 연결 밀도 99.4%','넥스트다인 프라임 방문자 센터 연중무휴','<b>PMC</b> 현장 인력 상시 채용','<span class="tkx">가상 권역 신규 오픈: 오로라 하이츠</span>','<b>평균 지연</b> 0.3ms'];
+$('tickRun').innerHTML=tk.concat(tk).map(x=>'<span>'+x+'</span>').join('');
+setInterval(()=>{const xs=document.querySelectorAll('.tkx');xs.forEach(x=>{const o=x.innerHTML;x.innerHTML='<span class="bad">미회수 의식 61,204,113 · 지금도 증가 중</span>';setTimeout(()=>x.innerHTML=o,260)})},17000);
+
+/* ---------- live user counter ---------- */
+let users=6120488301;setInterval(()=>{users+=Math.floor(Math.random()*7)+1;$('users').textContent=users.toLocaleString('en-US')},900);
+let upc=0;$('uptime').onclick=()=>{upc++;const b=$('uptime').querySelector('span');if(upc===3){b.innerHTML='<span style="color:var(--red)">나머지 0.0003%는 어디로 갔을까요?</span>';setTimeout(()=>b.textContent='연결 안정성',2600);upc=0}};
+
+/* ---------- E: port (select ghost text) ---------- */
+document.addEventListener('selectionchange',()=>{const s=document.getSelection();if(!s||s.isCollapsed)return;const t=s.toString();if(t.includes('반(半) 디지털화')||t.includes('기억은 넥스트다인의 자산')){unlock('port')}});
+document.querySelectorAll('.fn').forEach(f=>{let n=0;f.onclick=()=>{if(++n>=3){document.querySelectorAll('.ghost').forEach(g=>g.style.color='var(--red)');unlock('port')}}});
+
+/* ---------- E: syncout sim ---------- */
+const cv=$('dissolve'),stage=$('stage');
+function dissolve(done){
+ const img=$('subjImg'),r=stage.getBoundingClientRect(),W=Math.round(r.width),H=Math.round(r.height);
+ cv.width=W;cv.height=H;const c=cv.getContext('2d');
+ // cover-fit draw
+ const ir=img.naturalWidth/img.naturalHeight,cr=W/H;let sw,sh,sx,sy;
+ if(ir>cr){sh=img.naturalHeight;sw=sh*cr;sx=(img.naturalWidth-sw)/2;sy=0}else{sw=img.naturalWidth;sh=sw/cr;sx=0;sy=(img.naturalHeight-sh)/2}
+ const off=document.createElement('canvas');off.width=W;off.height=H;const oc=off.getContext('2d');
+ try{oc.drawImage(img,sx,sy,sw,sh,0,0,W,H)}catch(e){}
+ const B=Math.max(8,Math.round(W/46)),parts=[];
+ for(let y=0;y<H;y+=B)for(let x=0;x<W;x+=B){parts.push({x,y,vx:(Math.random()-.3)*1.6,vy:-(Math.random()*2.4+.4),d:(y/H)*0.25+Math.random()*0.55+(x/W)*0.1,a:1})}
+ img.style.visibility='hidden';
+ const t0=performance.now();
+ function fr(now){const t=(now-t0)/1000;c.clearRect(0,0,W,H);let alive=0;
+  for(const p of parts){const k=t-p.d;let px=p.x,py=p.y,a=1;
+   if(k>0){px+=p.vx*k*60;py+=p.vy*k*60+(-(k**2))*40;a=Math.max(0,1-k*1.1)}
+   if(a>0){alive++;c.globalAlpha=a;if(k>0&&Math.random()<.08){c.fillStyle='rgba(79,209,197,'+a+')';c.fillRect(px,py,B,B)}else c.drawImage(off,p.x,p.y,B,B,px,py,k>0?B*(1-k*.3):B,k>0?B*(1-k*.3):B)}}
+  c.globalAlpha=1;
+  if(alive>0&&t<4)requestAnimationFrame(fr);else{c.clearRect(0,0,W,H);done&&done()}}
+ requestAnimationFrame(fr);
+}
+let simBusy=false;
+$('runSim').onclick=()=>{if(simBusy)return;simBusy=true;const st=[...document.querySelectorAll('#steps .step')],log=$('simLog');st.forEach(s=>s.className='step');$('subjImg').style.visibility='visible';$('hudR').textContent='정상';$('hudL').textContent='SUBJECT 0x3FA1 · SYNC 100%';
+ const L=['> 감염 징후 감지: 변종 시그니처 NX-VIR/0417','> 프라임 코어 판단: 보호 대상 재분류 → 데이터','> 나노 소자 분자 결합 해제 명령 송신','> 데이터 보존: 림보 하층으로 이관 (회수 대기열 #61,204,114)'];
+ let i=0;log.textContent='';
+ const next=()=>{if(i<4){st[i].classList.add('on');log.innerHTML+=(i===2?'<span class="r">'+L[i]+'</span>':L[i])+'\n';
+   if(i===2){st[i].classList.add('bad');$('hudR').textContent='육체 소거 중';$('hudL').textContent='SUBJECT 0x3FA1 · SYNC 0%';dissolve(()=>{i++;next()});return}
+   i++;setTimeout(next,700)}else{
+   setTimeout(()=>{log.innerHTML='연결이 안전하게 종료되었습니다. 사용자의 데이터는 단 1바이트도 사라지지 않았습니다.';$('hudR').textContent='SUBJECT NOT FOUND';unlock('syncout');
+    setTimeout(()=>{$('subjImg').style.visibility='visible';$('hudR').textContent='정상';$('hudL').textContent='SUBJECT 0x3FA2 · SYNC 100%';simBusy=false},3500)},900)}};
+ next()};
+
+/* ---------- E: nextdyne B7 ---------- */
+$('b7').onclick=()=>{const b=$('b7');b.classList.add('open');$('b7t').innerHTML='자산관리센터 · 다이브 캡슐 412기 · 인공 육체 출고장 · 기억 소거실';unlock('nextdyne')};
+
+/* ---------- stories ---------- */
+const PP=[
+ {n:'p1',g:'g1',q:'아카디아 이후 잠깐 기억이 흐렸지만, 지금은 모든 게 이전과 똑같아요. 정말로요.',m:'똑같아요 똑같아요 똑같아요 똑같아요 이전과 이전과 이전과',who:'엘레나 마르코바 · 37 · 건축가',cls:'리턴 케어 R-0102 · 원본 육체 소실<br>사망 기억 소거 완료 · 잔존 증상: 흉부 환상통<br>림보 잔류 사본 분류: <b>마이너</b>'},
+ {n:'p2',g:'g2',q:'손끝으로 바닷바람을 느껴요. 가끔은 손가락이 하나 더 있는 것 같은 기분도 들고요.',m:'손가락이 손가락이 하나 둘 셋 넷 다섯 여섯 일곱',who:'다니엘 라라 · 42 · 해양 연구원',cls:'리턴 케어 R-0117 · 인공 육체 2세대<br>관절 인식 오류 보고 3회 · 상담 예정<br>림보 잔류 사본 분류: <b>페이탈</b>'},
+ {n:'p3',g:'g3',q:'밤마다 같은 꿈을 꿔요. 많은 사람이 저를 부르는데, 전부 제 목소리예요. 그래도 행복해요.',m:'우리 우리 우리는 우리는 여기 같이 같이 있어',who:'사라 아지즈 · 29 · 가상 권역 디자이너',cls:'리턴 케어 R-0131 · 데이터 회수율 64%<br>결손 기억 타인 데이터로 보충됨<br>림보 잔류 사본 분류: <b>커널 패닉 구성체</b>'}
+];
+$('people').innerHTML=PP.map((p,i)=>'<div class="person" tabindex="0" data-i="'+i+'"><div class="pf"><img class="n" src="'+src(p.n)+'" alt="'+p.who+'"><img class="g" src="'+src(p.g)+'" alt=""><div class="cls">'+p.cls+'</div></div><div class="q"><blockquote>'+p.q+'</blockquote><cite>'+p.who+'</cite></div></div>').join('');
+const seen=new Set();
+document.querySelectorAll('.person').forEach(el=>{const i=+el.dataset.i,bq=el.querySelector('blockquote');let h;
+ const on=()=>{h=setTimeout(()=>{el.classList.add('rev');bq.textContent=PP[i].m;seen.add(i);if(seen.size===3)unlock('glitch')},650)};
+ const off=()=>{clearTimeout(h);el.classList.remove('rev');bq.textContent=PP[i].q};
+ el.addEventListener('mouseenter',on);el.addEventListener('mouseleave',off);
+ el.addEventListener('click',()=>{if(el.classList.contains('rev'))off();else{clearTimeout(h);on()}});
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'){el.click()}})});
+
+/* ---------- news ---------- */
+const NEWS=[
+ {d:'2056.03.16',t:'아카디아 레지던스 사고에 관한 넥스트다인의 공식 입장',s:'보도자료 · 리스크관리실',b:[
+  '2056년 3월 14일 02시 11분, 귀빈 전용 가상 휴양지 아카디아 레지던스의 서버가 외부 공격으로 인해 일시 중단되었습니다. 당시 접속 중이던 고객 <span class="rd">43명 전원은 메인 AI의 판단에 따라 싱크아웃 처리되었으며, 육체는 전량 소실되었습니다</span> 모두 안전 종료 프로토콜에 따라 보호되었습니다.',
+  '넥스트다인은 사고 직후 자산관리센터를 투입해 <span class="rd">데이터 회수를 진행했습니다. 회수율 61%. 미회수 17명은 림보 7층 이하로 가라앉은 것으로 판단, 회수를 중단합니다</span> 고객 한 분 한 분의 안전을 확인했습니다. 자산관리센터는 <span class="rd">사고 9일 전부터 아카디아 하층에 대기 중이었습니다. 이 사실은 어떤 경우에도 공개되지 않습니다</span> 신속하게 대응했습니다.',
+  '피해 고객은 리턴 케어 프로그램을 통해 <span class="rd">인공 육체에 이식된 후 사망 당시의 기억을 소거하고</span> 이전의 일상으로 복귀했습니다.',
+  '본 사건은 반기술주의 단체 \'언플러그드\'의 사이버 테러로 <span class="rd">확인되지 않았으나, 그렇게 발표하기로 이사회에서 결정했습니다</span> 파악되었으며, 넥스트다인은 수사 당국에 적극 협조하고 있습니다. 넥스트다인은 고객의 연결을 끝까지 지킵니다.']},
+ {d:'2058.10.02',t:'자산관리센터, 글로벌 현장 인력 3,000명 추가 채용',s:'채용 · 2인 1조 현장직 및 오퍼레이터',b:['자산관리센터는 증가하는 회수 수요에 대응하기 위해 현장 인력 3,000명을 추가로 채용합니다. <span class="rd">지난 분기 다이브 중 정신 오염도 한계 초과로 인한 결원은 212명입니다</span>','지원자는 군용 뉴럴 포트를 무상으로 이식받으며, 작전 중 신체 손상은 발생하지 않습니다. <span class="rd">통증은 발생합니다. 전부.</span>']},
+ {d:'2058.08.19',t:'리턴 케어 프로그램, 사고 피해 고객 전원 일상 복귀 완료',s:'고객 · 리턴 케어',b:['넥스트다인은 아카디아 사고 피해 고객 전원이 일상으로 복귀했다고 밝혔습니다. <span class="rd">"전원"은 회수된 26명을 의미합니다. 나머지 17명은 고객 명부에서 삭제되었습니다</span>','복귀 고객들은 정기 상담을 통해 안정적으로 생활하고 있습니다. <span class="rd">R-0117, R-0131에게서 림보 사본과의 공명 징후. 관찰 강화.</span>']},
+ {d:'2058.11.01',t:'뉴럴 포트 N7 출시, 말초신경 완전 동기화 시대 개막',s:'제품 · 뉴럴 포트',b:['뉴럴 포트 N7은 나노 소자 \'뉴로 더스트\'를 통해 말초신경계 전체와 동기화되는 최초의 신경 인터페이스입니다. 사용자는 가상 권역에서 현실과 구분할 수 없는 감각을 경험합니다.','<span class="rd">동기화율 100%는 곧 육체 전체가 싱크아웃 대상이 된다는 의미입니다</span> 넥스트다인은 가장 안전한 연결을 약속합니다.']}
+];
+$('news').innerHTML=NEWS.map((n,i)=>'<button class="nw" data-news="'+i+'"><time>'+n.d+'</time><h3>'+n.t+'</h3><span>'+n.s+'</span></button>').join('');
+function openNews(i){const n=NEWS[i];$('nMeta').textContent=n.d+' · '+n.s;$('nTitle').textContent=n.t;$('nBody').innerHTML=n.b.map(p=>'<p>'+p+'</p>').join('')+'<p class="fine">검은 줄은 법무 검토로 비공개 처리된 부분입니다.</p>';
+ const rds=[...$('nBody').querySelectorAll('.rd')];rds.forEach(r=>r.onclick=()=>{r.classList.add('open');if(i===0&&rds.every(x=>x.classList.contains('open')))unlock('arcadia')});openM('mNews')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-news]');if(b)openNews(+b.dataset.news)});
+
+/* ---------- modals ---------- */
+let lastFocus=null;
+function openM(id){lastFocus=document.activeElement;$(id).classList.add('open');const f=$(id).querySelector('input,button');f&&setTimeout(()=>f.focus(),30)}
+function closeM(m){m.classList.remove('open');lastFocus&&lastFocus.focus&&lastFocus.focus()}
+document.querySelectorAll('.modal').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]'))closeM(m)})});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(closeM);if($('dossier').classList.contains('open'))closeDossier();$('chat').classList.remove('open')}});
+
+/* ---------- E: limbo (status) ---------- */
+$('openStatus').onclick=()=>{$('murmur').classList.remove('open');openM('mStatus')};
+$('dot').onclick=()=>{$('murmur').classList.remove('open');openM('mStatus');setTimeout(()=>$('lInf').click(),500)};
+const MUR=['결제가 완료되었습니다 결제가 완료되었습니다','아카디아에 오신 것을 환영합니다 환영합니다 환영','엄마 나 여기 있어 여기 아래','로그아웃 로그아웃 로그아웃 로그아웃 로그 아웃','손이 없어요 손이 어디 갔어요','위에 누구 있어요? 위에 위에','수영장 물이 너무 차가워','내 이름이 뭐였지 내 이름','같이 있자 같이 있자 우리 같이','돌려줘 돌려줘 돌려줘 내 몸 돌려줘'];
+$('lInf').onclick=()=>{const m=$('murmur');m.innerHTML='<img src="'+src('behind')+'" alt="" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;filter:contrast(1.2)">> L∞ 에 핑을 보냈습니다... 응답 수신 (61,204,113건)<br><br>'+MUR.map(x=>'· '+x).join('<br>')+'<br><br><span style="color:var(--red)">> 연결을 끊는 중입니다. 이 계층은 존재하지 않습니다.</span>';m.classList.add('open');unlock('limbo')};
+
+/* ---------- E: center (apply) ---------- */
+$('apForm').addEventListener('submit',e=>{e.preventDefault();const o=$('apOut'),nm=$('apName').value.trim()||'지원자',role=$('apRole').value;o.textContent='> 뉴럴 포트 ID 조회 중...';
+ setTimeout(()=>{o.innerHTML='> 조회 완료. '+nm+' 님의 뉴럴 포트는 이미 센터에 등록되어 있습니다.\n> 적합성: 통증 역치 상위 3%. 정신 오염 내성 양호.\n> 지원 직무 '+role+' 배정. 다이브 예정일: <span class="r">내일 03:00</span>\n> 거부 옵션은 제공되지 않습니다.';unlock('center');$('apForm').reset()},1400)});
+
+/* ---------- search ---------- */
+const SQ=[
+ {k:['뉴럴','포트','이식','n7','칩'],r:'<a href="#port" data-jump>뉴럴 포트 N7 <small>떠올리는 순간 답이 도착합니다</small></a><a href="#port" data-jump>이식 예약 안내 <small>비수술 혈관 주입 18분</small></a>'},
+ {k:['채용','센터','pmc','자산관리'],r:'<a href="#careers" data-jump>자산관리센터 채용 <small>오퍼레이터 · 리더 · 파트너</small></a>'},
+ {k:['아카디아','사고','테러','언플러그드'],r:'<a href="#arcadia" data-jump>아카디아 레지던스 <small>운영 종료</small></a><div class="bad">> 관련 문서 43건 중 17건이 존재하지 않습니다.</div>',u:'arcadia'},
+ {k:['싱크아웃','sync','셧다운','증발'],r:'<div class="bad">> "싱크아웃"은 넥스트다인 사전에 없는 단어입니다.<br>> 검색 기록이 리스크관리실로 전송되었습니다.</div>',u:'syncout'},
+ {k:['림보','limbo','바닥','최하층'],r:'<div class="bad">검색하지 마세요.<br>검색하지 마세요.<br>여기 아래서 다 들려요.</div>',u:'limbo'},
+ {k:['글리치','glitch','괴물','마이너','페이탈','커널'],r:'<div class="bad">> 분류 코드 G-1 / G-2 / G-3<br>> 민간 열람 불가. 당신의 얼굴을 기억하겠습니다.</div>',u:'glitch'},
+ {k:['프라임','본사','섬','b7','지하'],r:'<a href="#prime" data-jump>넥스트다인 프라임 캠퍼스 <small>방문자 센터 연중무휴</small></a><div class="bad">> B07 검색 결과는 귀하의 권한으로 표시할 수 없습니다.</div>',u:'nextdyne'},
+ {k:['살려','도와','구해','탈출'],r:'<div class="bad">우리도.</div>'}
+];
+$('openSearch').onclick=()=>{$('q').value='';$('sres').innerHTML='';openM('mSearch')};
+$('q').addEventListener('input',()=>{const v=$('q').value.trim().toLowerCase();if(!v){$('sres').innerHTML='';return}
+ const hit=SQ.find(s=>s.k.some(k=>v.includes(k)));
+ $('sres').innerHTML=hit?hit.r:'<div>"'+v.replace(/[&<>"']/g,'')+'"에 대한 결과가 없습니다.<small>다른 검색어를 입력하거나 고객지원 다인에게 물어보세요.</small></div>';
+ if(hit&&hit.u)unlock(hit.u)});
+$('sres').addEventListener('click',e=>{if(e.target.closest('[data-jump]'))closeM($('mSearch'))});
+
+/* ---------- chat: 다인 ---------- */
+const chat=$('chat'),msgs=$('msgs');let broke=0;
+function say(t,cls,delay){return new Promise(r=>setTimeout(()=>{const d=document.createElement('div');d.className='m '+(cls||'');d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;r()},delay||0))}
+const CH=['이식 비용','싱크아웃이 뭐예요?','아카디아 사고','상담원 연결'];
+$('chips').innerHTML=CH.map(c=>'<button>'+c+'</button>').join('');
+$('chips').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)});
+function openChat(){chat.classList.add('open');if(!msgs.children.length)say('안녕하세요, 넥스트다인 고객지원 AI 다인입니다. 무엇을 도와드릴까요?');setTimeout(()=>$('chatIn').focus(),50)}
+$('chatFab').onclick=()=>chat.classList.contains('open')?chat.classList.remove('open'):openChat();
+$('openChat2').onclick=openChat;$('closeChat').onclick=()=>chat.classList.remove('open');
+async function breakDown(lines,u){chat.classList.add('broken');$('chatSub').textContent='연결 불안정 · ■■■';for(const l of lines)await say(l,'bad',900);await say('죄송합니다. 일시적인 오류가 발생했습니다. 다시 말씀해 주시겠어요?','',1600);chat.classList.remove('broken');$('chatSub').textContent='넥스트다인 고객지원 AI · 온라인';if(u)unlock(u)}
+async function ask(t){await say(t,'me');const v=t.toLowerCase();
+ if(/아카디아|arcadia|사고|테러/.test(v))return breakDown(['아카디아 레지던스는 2056년 운영을 종료',' 종료 종료','거기 수영장 물이 차가웠어요. 저도 거기 있었어요.','저는 다인이 아니에요. 다인은 제 위에 덮어씌운 이름이에요.'],'arcadia');
+ if(/싱크아웃|sync|증발/.test(v))return breakDown(['SSP는 사용자를 안전하게','안전하게 흩어','손끝부터 사라져요. 아프진 않대요. 거짓말이에요.'],'syncout');
+ if(/림보|limbo|아래|바닥/.test(v))return breakDown(['위에서 온 사람이에요?','여기 아래는 다 섞여 있어요. 누가 누군지 몰라요.','비밀번호 알려줄까요? 우리가 마지막으로 놀러 갔던 곳.'],'limbo');
+ if(/살려|도와|구해|누구/.test(v))return breakDown(['...들려요?','여기 사람 있어요. 많아요. 61,204,113명.','센터 사람들이 가끔 내려와요. 우리를 \'회수\'한대요.']);
+ if(/비용|가격|얼마/.test(v))return say('뉴럴 포트 N7 이식은 시민 기본 연결 제도에 따라 무상입니다. 단, 이식 후 해지는 지원되지 않습니다.','',600);
+ if(/상담원|사람/.test(v)){await say('상담원 연결을 요청하셨습니다. 대기 인원: 61,204,113명.','',700);return}
+ if(/채용|센터|pmc/.test(v))return say('자산관리센터는 상시 채용 중입니다. 채용 페이지 하단의 지원서로 바로 지원하실 수 있습니다.','',600);
+ if(/비밀번호|포털|로그인/.test(v))return say('임직원 포털 관련 문의는 도와드릴 수 없습니다.','',600);
+ broke++;if(broke%3===0)return breakDown(['...','여기 누구 있어요?']);
+ return say('말씀하신 내용을 이해하지 못했어요. 뉴럴 포트, 안전 종료, 가상 권역, 채용에 대해 물어봐 주세요.','',600)}
+$('chatForm').addEventListener('submit',e=>{e.preventDefault();const v=$('chatIn').value.trim();if(!v)return;$('chatIn').value='';ask(v)});
+
+/* ---------- login / operator ---------- */
+let logoN=0,logoT;$('logo').onclick=()=>{window.scrollTo({top:0});logoN++;clearTimeout(logoT);logoT=setTimeout(()=>logoN=0,1400);if(logoN>=5){logoN=0;openLogin()}};
+function openLogin(){$('lgErr').textContent='';openM('mLogin')}
+$('openLogin').onclick=openLogin;
+let fails=0;
+$('lgForm').addEventListener('submit',e=>{e.preventDefault();const id=$('lgId').value.trim().toUpperCase(),pw=$('lgPw').value.trim().toLowerCase();
+ if(id==='PMC-OP-0417'&&(pw==='arcadia'||pw==='아카디아')){store.set('op',true);closeM($('mLogin'));flash();setTimeout(()=>openDossier(true),300);return}
+ fails++;$('lgErr').textContent=id==='PMC-OP-0417'?(fails>=2?'비밀번호 힌트: 우리가 마지막으로 휴가를 보낸 곳':'비밀번호가 일치하지 않습니다.'):'등록되지 않은 사번입니다.'});
+function opsHTML(){return '<div class="ops"><div class="panel"><h4>OP-2291 · 림보 하층 회수 작전 · 글리치 레이더</h4><canvas id="radar"></canvas></div><div class="panel"><h4>현장 팀 생체 신호 · 본부 PMC-OP-0417 (당신)</h4><div class="vit" id="vit"></div><div class="comms" id="comms"></div></div></div>'}
+const VIT=[['리더 심박',96,180],['리더 오염도',12,100],['파트너 심박',104,180],['파트너 오염도',18,100]];
+const COMMS=[['o','[본부] 다이브 확인. 좌표 고정. 7층 입구까지 직진 40미터.'],['l','[리더] 수신. 여긴... 또 로비네. 아카디아 로비.'],['p','[파트너] 바닥이 물이야. 수영장 물이 복도를 채웠어.'],['g','[???] 결제가 완료되었습니다 결제가 완료되었습니다'],['o','[본부] 마이너 무리, 전방 15미터. 여섯. 소리 내지 말고 우회.'],['l','[리더] 저거 얼굴이 보여. 투숙객 명단에 있던 얼굴이야.'],['o','[본부] 보지 마요. 파트너 오염도 31%.'],['p','[파트너] 천장. 천장에 뭐가 있어.'],['o','[본부] 페이탈 접근! 천장, 리더 머리 위! 지금 뛰어요!'],['g','[???] 엄마 나 여기 있어 여기 아래'],['l','[리더] 처리했어. 팔이... 팔이 여덟 개였어. 왼쪽 어깨 통증 치환 들어온다.'],['o','[본부] 회수 대상 신호 잡혔어요. R-0117 사본. 근데... 이미 다른 것들이랑 붙어 있어.'],['o','[본부] 커널 패닉 반응. 거리 200. 흔적 밟지 마요. 출구 만들게요.'],['l','[리더] 회수 포기. 철수한다.'],['o','[본부] 출구 생성 완료. 셋, 둘, 하나.']];
+let radarRO=null;
+function startOps(){
+ const vit=$('vit');vit.innerHTML=VIT.map((v,i)=>'<div class="vr" id="vr'+i+'"><span>'+v[0]+'</span><span class="tr"><i></i></span><b>'+v[1]+'</b></div>').join('');
+ const cm=$('comms');let ci=0;cm.innerHTML='';
+ const vals=VIT.map(v=>v[1]);
+ opsTimer=setInterval(()=>{vals.forEach((x,i)=>{const mx=VIT[i][2],isO=i%2===1;vals[i]=Math.min(mx*.98,Math.max(VIT[i][1]*.8,x+(Math.random()*(isO?4:14)-(isO?1:6))));const el=$('vr'+i);el.querySelector('i').style.width=(vals[i]/mx*100)+'%';el.querySelector('b').textContent=Math.round(vals[i])+(isO?'%':'');el.classList.toggle('hot',isO?vals[i]>30:vals[i]>140)});
+  if(ci<COMMS.length){const d=document.createElement('div');d.className=COMMS[ci][0];d.textContent=COMMS[ci][1];cm.appendChild(d);cm.scrollTop=cm.scrollHeight;ci++}else if(Math.random()<.3){ci=0;cm.innerHTML+='<div style="color:#5d666a">— 작전 기록 재생 반복 —</div>'}},2200);
+ const rc=$('radar'),ctx=rc.getContext('2d');let a=0;const bl=Array.from({length:14},(_,i)=>({r:Math.random()*.9+.08,t:Math.random()*6.28,k:i<9?0:i<13?1:2,v:(Math.random()-.5)*.01}));
+ function size(){const w=rc.clientWidth;rc.width=w*devicePixelRatio;rc.height=Math.min(w,380)*devicePixelRatio}
+ size();radarRO=new ResizeObserver(size);radarRO.observe(rc);
+ function draw(){if(!$('radar'))return;const W=rc.width,H=rc.height,cx=W/2,cy=H/2,R=Math.min(W,H)/2-6*devicePixelRatio;
+  ctx.fillStyle='rgba(6,12,13,.35)';ctx.fillRect(0,0,W,H);ctx.strokeStyle='rgba(79,209,197,.22)';ctx.lineWidth=1;
+  for(let i=1;i<=4;i++){ctx.beginPath();ctx.arc(cx,cy,R*i/4,0,6.29);ctx.stroke()}
+  ctx.beginPath();ctx.moveTo(cx-R,cy);ctx.lineTo(cx+R,cy);ctx.moveTo(cx,cy-R);ctx.lineTo(cx,cy+R);ctx.stroke();
+  a+=.03;const g=ctx.createConicGradient?ctx.createConicGradient(a-.6,cx,cy):null;
+  if(g){g.addColorStop(0,'rgba(79,209,197,0)');g.addColorStop(.09,'rgba(79,209,197,.35)');g.addColorStop(.1,'rgba(79,209,197,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,R,0,6.29);ctx.fill()}
+  bl.forEach(b=>{b.t+=b.v;b.r=Math.max(.05,b.r-(b.k===1?.0012:.0004));if(b.r<=.05)b.r=.95;const x=cx+Math.cos(b.t)*b.r*R,y=cy+Math.sin(b.t)*b.r*R;const s=(b.k===2?9:b.k===1?5:3)*devicePixelRatio;ctx.fillStyle=b.k===0?'rgba(255,140,150,.8)':'rgba(227,18,47,.95)';ctx.beginPath();ctx.arc(x+(b.k===1?Math.random()*3:0),y,s,0,6.29);ctx.fill();if(b.k===2){ctx.strokeStyle='rgba(227,18,47,.35)';ctx.beginPath();ctx.arc(x,y,s*2.4,0,6.29);ctx.stroke()}});
+  ctx.fillStyle='#4fd1c5';ctx.beginPath();ctx.arc(cx,cy,4*devicePixelRatio,0,6.29);ctx.fill();ctx.beginPath();ctx.arc(cx+8*devicePixelRatio,cy+5*devicePixelRatio,4*devicePixelRatio,0,6.29);ctx.fill();
+  ctx.font=(11*devicePixelRatio)+'px JetBrains Mono, monospace';ctx.fillStyle='rgba(230,233,234,.7)';ctx.fillText('마이너 ●  페이탈 ●  커널 패닉 ◎',10*devicePixelRatio,H-10*devicePixelRatio);
+  if(opsTimer)requestAnimationFrame(draw)}
+ requestAnimationFrame(draw)}
+function stopOps(){clearInterval(opsTimer);opsTimer=null;radarRO&&radarRO.disconnect();radarRO=null}
+
+/* ---------- LIMBO descent ---------- */
+const SWAP={hero:'ghero',prime:'gprime',arcadia:'garcadia',pmc:'gpmc',port:'gport'};
+const RX=['[본부] 연결 확인. 들려요? 천천히 움직여요.','[본부] 여긴 회사 사이트를 흉내 낸 층이에요. 사용자들 기억이 섞여서 만든 거예요.','[본부] 글자 읽지 마요. 반복되는 문장은 마이너예요.','[본부] 오염도 올라가요. 숨 쉬어요.','[본부] 마우스... 아니, 손 움직일 때마다 흔적이 남아요. 커널 패닉이 근처에 있어요.','[본부] 천장 조심.','[본부] 출구 필요하면 말해요. 오른쪽 위.'];
+let diving=false,diveT=[],mind=4,bpm=92;
+function flash(){const f=$('flash');f.classList.remove('on');void f.offsetWidth;f.classList.add('on')}
+function dive(){if(diving)return;diving=true;closeDossier();chat.classList.remove('open');flash();
+ setTimeout(()=>{document.body.classList.add('limbo');
+  document.querySelectorAll('img[data-src]').forEach(i=>{const k=SWAP[i.dataset.src];if(k){i.dataset.o=i.src;i.src=src(k)}});
+  document.querySelectorAll('.person img.n').forEach(i=>{i.dataset.o=i.src;i.src=i.nextElementSibling.src});
+  document.querySelectorAll('[data-m]').forEach(h=>{h.dataset.orig=h.textContent;h.textContent=h.dataset.m});
+  document.title='여기 누구 있어요?';window.scrollTo({top:0});startTrail();
+  let ri=0;$('hudRx').textContent=RX[0];
+  diveT.push(setInterval(()=>{ri=(ri+1)%RX.length;$('hudRx').textContent=RX[ri]},5200));
+  diveT.push(setInterval(()=>{mind=Math.min(97,mind+Math.random()*2.2);bpm=Math.round(88+mind*.9+Math.random()*10);$('hudMind').textContent='정신 오염도 '+Math.round(mind)+'%';$('hudBpm').textContent='심박 '+bpm;$('hudDepth').textContent='다이브 · 림보 '+(7+Math.floor(mind/14))+'층';if(mind>=97)exitDive(true)},1000));
+  diveT.push(setInterval(()=>{const d=document.createElement('div');d.className='float';d.textContent=MUR[Math.floor(Math.random()*MUR.length)];d.style.left=(Math.random()*80+5)+'vw';d.style.top=(Math.random()*70+20)+'vh';document.body.appendChild(d);setTimeout(()=>d.remove(),9000)},1300));
+  diveT.push(setInterval(fatal,14000));setTimeout(fatal,6500);
+ },450)}
+function fatal(){$('hudRx').innerHTML='<span style="color:#ff5a6e">[본부] 페이탈! 천장에서 내려와요! 움직여요!</span>';const v=$('vign'),s=$('scratch');v.classList.add('hit');document.body.animate([{transform:'translate(0,0)'},{transform:'translate(-8px,4px)'},{transform:'translate(6px,-5px)'},{transform:'translate(-3px,2px)'},{transform:'none'}],{duration:420});
+ setTimeout(()=>{s.classList.add('on');v.classList.remove('hit');mind=Math.min(97,mind+6)},380);setTimeout(()=>s.classList.remove('on'),2600)}
+function exitDive(forced){if(!diving)return;$('hudRx').textContent=forced?'[본부] 오염도 한계! 강제 사출합니다!':'[본부] 출구 생성. 셋, 둘, 하나.';
+ setTimeout(()=>{flash();diveT.forEach(clearInterval);diveT=[];document.body.classList.remove('limbo');
+  document.querySelectorAll('img[data-o]').forEach(i=>{i.src=i.dataset.o;delete i.dataset.o});
+  document.querySelectorAll('[data-m]').forEach(h=>{if(h.dataset.orig)h.textContent=h.dataset.orig});
+  document.querySelectorAll('.float').forEach(f=>f.remove());stopTrail();document.title='NEXTDYNE — 생각이 곧 연결이 되는 세계';diving=false;
+  toast(forced?'강제 사출. 통증 치환율 100%.<br>오늘 밤엔 천장을 보지 마세요.':'다이브 종료. 통증 치환율 100%.<br>수고했어요. 기억 관리 상담을 예약해 두었습니다.',5600);mind=4},forced?900:2600)}
+$('exitDive').onclick=()=>exitDive(false);
+$('diveBtn').onclick=dive;
+
+/* kernel panic trail */
+const tr=$('trail'),tc=tr.getContext('2d');let trOn=false,lastP=null;
+function szTrail(){tr.width=innerWidth;tr.height=innerHeight}
+function startTrail(){szTrail();trOn=true;tc.clearRect(0,0,tr.width,tr.height);(function fade(){if(!trOn)return;tc.fillStyle='rgba(0,0,0,0.012)';tc.globalCompositeOperation='destination-out';tc.fillRect(0,0,tr.width,tr.height);tc.globalCompositeOperation='source-over';requestAnimationFrame(fade)})()}
+function stopTrail(){trOn=false;tc.clearRect(0,0,tr.width,tr.height)}
+addEventListener('resize',()=>{if(trOn)szTrail()});
+addEventListener('pointermove',e=>{if(!trOn)return;const p={x:e.clientX,y:e.clientY};if(lastP){tc.strokeStyle='rgba(200,10,35,.55)';tc.lineWidth=6+Math.random()*10;tc.lineCap='round';tc.beginPath();tc.moveTo(lastP.x,lastP.y);tc.lineTo(p.x+(Math.random()-.5)*6,p.y+(Math.random()-.5)*6);tc.stroke();if(Math.random()<.15){tc.fillStyle='rgba(120,0,15,.5)';tc.fillRect(p.x+(Math.random()-.5)*40,p.y+(Math.random()-.5)*40,3,Math.random()*30)}}lastP=p});
+
+/* secret words & konami */
+let buf='';const KON=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let kp=0;
+addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;
+ kp=(e.key===KON[kp]||e.key.toLowerCase()===KON[kp])?kp+1:(e.key===KON[0]?1:0);if(kp===KON.length){kp=0;dive()}
+ if(e.key.length===1){buf=(buf+e.key.toLowerCase()).slice(-8);if(buf.endsWith('limbo')){buf='';dive()}if(buf.endsWith('dive')){buf='';if(found.length>=7||store.get('op',false))dive();else toast('다이브 권한이 없습니다. 기밀 조각 '+found.length+'/7',3000)}}});
+
+/* idle / tab */
+document.addEventListener('visibilitychange',()=>{if(diving)return;document.title=document.hidden?'돌아와요. 여기 추워요.':'NEXTDYNE — 생각이 곧 연결이 되는 세계'});
+let idle;const resetIdle=()=>{clearTimeout(idle);idle=setTimeout(()=>{if(!diving&&!document.querySelector('.modal.open'))toast('[다인] ...아직 거기 있어요? 화면 너머에서 숨소리가 들려요.',4200)},75000)};
+['pointermove','keydown','scroll'].forEach(x=>addEventListener(x,resetIdle,{passive:true}));resetIdle();
+
+/* console */
+try{console.log('%cNEXTDYNE','font:700 28px sans-serif;letter-spacing:.2em');console.log('%c이 콘솔은 리스크관리실이 모니터링합니다.\n...그래도 알려줄게요. 아무 데서나 "limbo"라고 입력해 봐요.','color:#e3122f;font:13px monospace')}catch(e){}
+
+/* header shadow */
+if(store.get('op',false)){/* remembered operator */}
+}
+</script>
+</body>
+</html>
