@@ -21,9 +21,10 @@ button{font:inherit;cursor:pointer}
 ::selection{background:var(--ink);color:#fff}
 
 /* ticker */
-.ticker{background:var(--deep);color:#c9cdcf;font:12.5px/1 var(--lat);letter-spacing:.02em;overflow:hidden;white-space:nowrap;height:30px;display:flex;align-items:center}
-.ticker .run{display:inline-flex;flex:none;width:max-content;gap:44px;animation:tick 60s linear infinite;padding-left:100%}
-.ticker .run>span{flex:none;white-space:nowrap}.ticker b{color:#fff;font-weight:500}.ticker .up{color:#4fd1c5}
+.ticker{background:var(--deep);color:#c9cdcf;font:12.5px/30px var(--lat);letter-spacing:.02em;overflow:hidden;white-space:nowrap;height:30px;display:block}
+.ticker .run{display:inline-block;white-space:nowrap;padding-left:100%;animation:tick 60s linear infinite;will-change:transform}
+.ticker .run>span{display:inline-block;white-space:nowrap;margin-right:48px;vertical-align:top}
+.ticker b{color:#fff;font-weight:500}.ticker .up{color:#4fd1c5}
 .ticker .bad{color:var(--red)}
 @keyframes tick{to{transform:translateX(-100%)}}
 
